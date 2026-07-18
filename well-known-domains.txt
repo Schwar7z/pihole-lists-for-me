@@ -7,3 +7,4 @@ xboxservices.com
 mshome.net
 *.adobe.com
 adobe.io
+*facebook.com
