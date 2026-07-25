@@ -1,0 +1,8 @@
+*qikify.com
+*shopify.com
+*.vitals.app
+*vitals.c*
+gemcommerce.*
+appsolve.io
+shop.app
+*.shopifysvc.*
