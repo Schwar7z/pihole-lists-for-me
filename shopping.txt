@@ -7,3 +7,4 @@ appsolve.io
 shop.app
 *.shopifysvc.*
 temu.com
+advertising.amazon.dev
