@@ -6,5 +6,5 @@ gemcommerce.*
 appsolve.io
 shop.app
 *.shopifysvc.*
-temu.com
+*.temu.com
 advertising.amazon.dev
