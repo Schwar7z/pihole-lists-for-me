@@ -6,3 +6,4 @@ gemcommerce.*
 appsolve.io
 shop.app
 *.shopifysvc.*
+temu.com
