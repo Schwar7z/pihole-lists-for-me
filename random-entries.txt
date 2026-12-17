@@ -1,7 +1,7 @@
 tsfe.trafficshaping.dsp.mp.microsoft.com
 edge-microsoft-com.dual-a-0036.a-msedge.net
 optimizationguide-pa.googleapis.com
-x1.c.lencr.org
 patorjk.com
 e10370.d.akamaiedge.net
 exp-tas.com
+amazon-adsystem.com
